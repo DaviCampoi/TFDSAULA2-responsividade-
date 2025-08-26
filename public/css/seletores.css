@@ -3,14 +3,14 @@
     margin: 0;
 }
 
-.content ul.demo>li {
+.content ul.demo > li {
     border-left: 2px solid transparent;
     background-color: #F0F0F0;
     padding: 8px;
     margin-bottom: 2px;
 }
 
-.content ul.demo>li.selected {
+.content ul.demo > li.selected {
     border-left: 2px solid #000;
     background-color: #00FF00;
 }
@@ -18,9 +18,74 @@
 
 /** CODAR SELETORES **/
 
-/* EX 1*/
-.content ul.demo>li:first-child {
+/* EX 1 — fundo amarelo */
+.content ul.demo > li.exemplo {
     background-color: yellow;
 }
 
-/** Continue aqui **/
+/* EX 2 — texto vermelho (#unico) */
+#unico {
+    color: red;
+}
+
+/* EX 3 — data-type="attr" sublinhado */
+li[data-type="attr"] {
+    text-decoration: underline;
+}
+
+/* EX 4 — data-role~="user" em itálico */
+li[data-role~="user"] {
+    font-style: italic;
+}
+
+/* EX 5 — :first-child fonte maior */
+.content ul.demo > li:first-child {
+    font-size: 20px;
+}
+
+/* EX 6 — :last-child borda azul */
+.content ul.demo > li:last-child {
+    border: 2px solid blue;
+}
+
+/* EX 7 — .ativo fundo cinza */
+.content ul.demo > li.ativo {
+    background-color: gray;
+}
+
+/* EX 8 — span dentro do li em negrito */
+.content ul.demo > li span {
+    font-weight: bold;
+}
+
+/* EX 9 — .especial.destaque texto maiúsculo */
+.content ul.demo > li.especial.destaque {
+    text-transform: uppercase;
+}
+
+/* EX 10 — lang="pt-br" texto verde */
+li[lang="pt-br"] {
+    color: green;
+}
+
+/* EX 11 — title começa com "começa" em itálico */
+li[title^="começa"] {
+    font-style: italic;
+}
+
+/* EX 12 — title termina com "com" fundo rosa */
+li[title="termina-com"] span {
+    background-color: rgb(252, 2, 235);
+}
+
+
+/* --- Responsividade --- */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+
+    aside {
+        width: 100%;
+    }
+}
